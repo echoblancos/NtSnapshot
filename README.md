@@ -2,7 +2,7 @@
 
 LSASS process memory snapshot tool using direct NT syscalls and a custom minidump writer.
 
-Full writeup : https://echoblancos/tradecraft/ntsnapshot-lsass-dump/en
+Full writeup : [EchoBlancos](https://echoblancos/tradecraft/ntsnapshot-lsass-dump/en)
 
 ## Features
 
